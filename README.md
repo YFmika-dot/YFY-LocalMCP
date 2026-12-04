@@ -71,3 +71,7 @@ This project is a small Windows deployment wrapper, based on Desktop Commander M
 - https://github.com/w0fv1/ChatGPT-Windows-MCP
 
 The upstream runtime retains its original MIT license in upstream-snapshot/LICENSE.
+
+## License
+
+MIT — see [LICENSE](LICENSE). The bundled Desktop Commander snapshot retains its original copyright and [MIT license](upstream-snapshot/LICENSE).
