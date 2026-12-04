@@ -1,0 +1,6 @@
+@echo off
+setlocal
+for %%V in (TUNNEL_CLIENT_HTTP_PROXY CONTROL_PLANE_HTTP_PROXY HARPOON_HTTP_PROXY MCP_HTTP_PROXY HTTP_PROXY HTTPS_PROXY ALL_PROXY NO_PROXY) do set "%%V="
+echo Direct outbound HTTPS mode.
+call "%~dp001_START_TUNNEL.cmd"
+exit /b %ERRORLEVEL%

@@ -1,0 +1,11 @@
+node_modules/
+*.log
+.env*
+*.pem
+*.key
+*.pfx
+*.toml
+install-report.txt
+config.json
+device.json
+profiles/
